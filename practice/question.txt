@@ -1,0 +1,12 @@
+                    FUNCTION 
+                    
+1	Find the sum of two numbers using a function	Easy
+2	Calculate the area of a circle	Easy
+3	Find the largest of three numbers	Easy
+4	Check whether a number is positive or negative, including zero	Easy
+5	Calculate the sum of first n natural numbers	Easy
+6	Count vowels in a string	Moderate
+7	Generate a Fibonacci sequence	Moderate
+8	Check whether a string is a palindrome	Moderate
+9	Remove duplicates from a list	Moderate
+10	Calculate minimum, maximum and average using a function	Moderate
