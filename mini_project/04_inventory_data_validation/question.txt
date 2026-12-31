@@ -1,0 +1,6 @@
+# Business problem
+# You are working as a junior data analyst for a warehouse. Your manager provides a list of quantities received from suppliers throughout the day. The data contains numerical strings, missing values, text, negative numbers and zeros.
+
+# Your responsibility is to convert valid quantities into integers and reject invalid records without interrupting the processing of the remaining data. Any quantity that is zero or negative must be rejected using raise ValueError. Store valid and invalid records in separate lists.
+
+# Finally, generate a report showing the total records processed, valid and invalid records, total inventory received and average quantity received. If no valid records exist, display N/A for the average.
