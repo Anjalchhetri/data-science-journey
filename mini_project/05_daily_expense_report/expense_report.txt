@@ -1,0 +1,9 @@
+========== DAILY EXPENSE REPORT ==========
+total record:9
+valid record:5
+invalid record:4
+total expenses:3100
+average expensesd:620.0
+highest expenses:1200
+lowest expenses:250
+==============================================

@@ -1,0 +1,5 @@
+You are working as a junior data analyst for a company. Your manager provides a text file containing daily expenses in rupees. Some records contain invalid text, blank lines, negative amounts and zeros.
+
+Your responsibility is to read the expense file, convert valid amounts into integers and reject invalid records without stopping the program. Calculate the total expenses, average expense, highest and lowest expenses, and the number of valid and invalid records.
+
+Instead of simply displaying the results in the terminal, your manager wants the entire report saved in a separate text file. If no valid expenses are found, display N/A for the average, highest and lowest expenses.
