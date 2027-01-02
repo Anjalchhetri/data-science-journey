@@ -1,0 +1,11 @@
+# You are working as a junior developer for a company that employs both full-time and part-time employees. Full-time employees receive a fixed monthly salary, while part-time employees are paid according to the number of hours they work.
+
+# Your manager asks you to design a reusable employee payroll system using object-oriented programming. Every employee should have a name and an employee ID. Both employee types must provide a salary calculation method, using their respective payment rules.
+
+# The program should display each employee's ID, name and calculated salary, along with the company's total and average monthly payroll.
+
+# Dataset
+# ID	Name	Employeetype	Payment details
+# 101	Ram	   Full-time	    Rs. 40,000 monthly
+# 102	Sita	Part-time	    120 hours × Rs. 250
+# 103	Hari	Full-time	    Rs. 35,000 monthly
